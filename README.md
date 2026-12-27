@@ -2,10 +2,12 @@
 
 What every food does. Most foods restore HP or MP at once and also raise stats for a while.
 
-- **Buffs stack:** the game adds up all active food buffs, so eating several foods gives you all of them.
+- **Buffs don't stack:** you have one food effect at a time. The next food with a stat buff replaces the last one, even if it is weaker.
+- Drinks that restore MP over time use the same slot: a Coffee ends your Beef Curry buff, and the other way round.
+- Food that only heals leaves your buff alone.
 - "HP + MP" means that amount of each.
-- **How sure is this:** the numbers come from the unmodded game's own data, and stacking and durations from
-  reading the game's code (2026-12-27). None of it has been timed or tested in play yet.
+- **How sure is this:** the numbers come from the unmodded game's own data, and how buffs replace each other and
+  how long they last from reading the game's code (2026-12-27). None of it has been timed or tested in play yet.
 
 STR = strength, INT = intelligence, CON = constitution, MND = mind, LCK = luck.
 
